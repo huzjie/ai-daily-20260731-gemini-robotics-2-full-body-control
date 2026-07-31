@@ -1,0 +1,45 @@
+# Auto detect text files and perform LF normalization
+*        text=auto
+
+# Source code
+*.py     text diff=python
+*.js     text
+*.ts     text
+*.jsx    text
+*.tsx    text
+*.html   text
+*.css    text
+*.scss   text
+
+# Configuration
+*.json   text
+*.yaml   text
+*.yml    text
+*.toml   text
+*.xml    text
+*.ini    text
+
+# Documentation
+*.md     text
+*.rst    text
+*.txt    text
+
+# Scripts
+*.sh     text eol=lf
+*.bash   text eol=lf
+*.bat    text eol=crlf
+*.cmd    text eol=crlf
+
+# Data files
+*.csv    text
+*.tsv    text
+
+# Binary files
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.gif    binary
+*.ico    binary
+*.pdf    binary
+*.zip    binary
+*.tar.gz binary
